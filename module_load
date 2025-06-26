@@ -1,3 +1,4 @@
 module load spack-modules/135
 module load py-numpy/1.26.4-ta33fll
-
+module load py-pandas/2.2.3-o3j5lr2
+module load py-matplotlib/3.9.2-krfyou2
